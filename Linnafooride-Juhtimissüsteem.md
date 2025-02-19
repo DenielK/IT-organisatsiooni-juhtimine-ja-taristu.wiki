@@ -57,5 +57,6 @@ Devices used: sensors, cameras.
 
 ## Protocols: MQTT
 
-Real-time data processing
+to connect MQTT sensors.
+REST API for data management.
 
