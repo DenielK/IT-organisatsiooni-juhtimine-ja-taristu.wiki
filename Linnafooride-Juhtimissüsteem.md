@@ -1,5 +1,7 @@
 Projekti ülevaade
+
 Projekti eesmärk
+
 (Kirjelda projekti eesmärki – mida see lahendab ja kuidas.)
 
 Probleemi kirjeldus
@@ -11,22 +13,42 @@ Lahenduse kirjeldus
 # Arhitektuur
 ## Frontend
 Kasutatud tehnoloogiad: React / Vue.js
+
 Peamised komponendid:
+
 Kasutajaliides liiklusandmete kuvamiseks
+
 Signaalide käsitsi muutmise funktsionaalsus
+
 Kaardiintegratsioon reaalajas andmetega
-Backend
+
+## Backend
+
 Kasutatud tehnoloogiad: Flask / Node.js
+
 API funktsioonid:
+
 Liiklusandmete töötlemine
+
 Optimeerimisalgoritmid
+
 Autentimine ja andmeturve
-Andmebaas
+
+## Andmebaas
+
 Andmebaas: PostgreSQL
+
 Struktuur ja tabelid:
+
 Liiklusandmete salvestamine
+
 Ajalooliste andmete analüüs
+
 Riistvaraline integratsioon
+
 Kasutatud seadmed: Andurid, kaamerad
-Protokollid: MQTT
+
+## Protokollid: MQTT
+
 Andmete töötlemine reaalajas
+
