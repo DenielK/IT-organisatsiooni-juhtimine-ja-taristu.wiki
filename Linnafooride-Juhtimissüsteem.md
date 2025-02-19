@@ -1,6 +1,6 @@
-# **# Project overview**
+# **Project overview**
 
-**## Project objective**
+Project objective
 
 * Optimising urban traffic management to reduce congestion and improve traffic flow.
 
