@@ -1,1 +1,0 @@
-Deniel Kruusman TARgv24 completed works
