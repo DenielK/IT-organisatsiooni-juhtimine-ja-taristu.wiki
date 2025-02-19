@@ -8,7 +8,7 @@ Probleemi kirjeldus
 Lahenduse kirjeldus
 (Selgita, kuidas tarkvara töötab ja milliseid eeliseid see pakub.)
 
-# Arhitektuur# 
+# Arhitektuur
 ## Frontend## 
 Kasutatud tehnoloogiad: React / Vue.js
 Peamised komponendid:
