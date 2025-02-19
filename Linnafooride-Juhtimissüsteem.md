@@ -1,54 +1,61 @@
-Projekti ülevaade
+**# Project overview**
 
-Projekti eesmärk
+**## Project objective**
 
-(Kirjelda projekti eesmärki – mida see lahendab ja kuidas.)
+* Optimising urban traffic management to reduce congestion and improve traffic flow.
 
-Probleemi kirjeldus
-(Kirjelda, milline probleem eksisteerib ja miks on vajalik lahendus.)
+## **Description of the problem**
 
-Lahenduse kirjeldus
-(Selgita, kuidas tarkvara töötab ja milliseid eeliseid see pakub.)
+* Congestion causes delays and increases environmental pollution.
+* Current traffic light management systems do not respond quickly enough to real-time traffic data.
+* An intelligent system that dynamically adapts to traffic conditions is needed.
 
-# Arhitektuur
+**## Description of the solution**
+
+* A smart system that adjusts traffic light signals in real time.
+* Uses sensors and cameras to collect traffic data.
+* Advanced algorithmic control that optimises traffic light timing.
+* A real-time management interface that allows manual adjustment and overview of traffic flow.
+
+# # Architecture
 ## Frontend
-Kasutatud tehnoloogiad: React / Vue.js
+Technologies used.
 
-Peamised komponendid:
+Main components:
 
-Kasutajaliides liiklusandmete kuvamiseks
+User interface for displaying traffic data
 
-Signaalide käsitsi muutmise funktsionaalsus
+Reality visualization for traffic traffic signals
 
-Kaardiintegratsioon reaalajas andmetega
+Map integration with real-time data
 
 ## Backend
 
-Kasutatud tehnoloogiad: Flask / Node.js
+Technologies used: Flask / Node.js.
 
-API funktsioonid:
+API features:
 
-Liiklusandmete töötlemine
+Traffic data processing
 
-Optimeerimisalgoritmid
+Optimization algorithms
 
-Autentimine ja andmeturve
+Authentication and data security
 
-## Andmebaas
+## Database
 
-Andmebaas: PostgreSQL
+Database: PostgreSQL
 
-Struktuur ja tabelid:
+Structure and tables:
 
-Liiklusandmete salvestamine
+Traffic data storage
 
-Ajalooliste andmete analüüs
+Historical data analysis
 
-Riistvaraline integratsioon
+Data integration
 
-Kasutatud seadmed: Andurid, kaamerad
+Devices used: sensors, cameras.
 
-## Protokollid: MQTT
+## Protocols: MQTT
 
-Andmete töötlemine reaalajas
+Real-time data processing
 
