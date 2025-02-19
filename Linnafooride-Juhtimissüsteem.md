@@ -1,6 +1,6 @@
 # **Project overview**
 
-Project objective
+## **Project objective**
 
 * Optimising urban traffic management to reduce congestion and improve traffic flow.
 
@@ -10,7 +10,7 @@ Project objective
 * Current traffic light management systems do not respond quickly enough to real-time traffic data.
 * An intelligent system that dynamically adapts to traffic conditions is needed.
 
-**## Description of the solution**
+## **Description of the solution**
 
 * A smart system that adjusts traffic light signals in real time.
 * Uses sensors and cameras to collect traffic data.
