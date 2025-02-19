@@ -57,6 +57,7 @@ Devices used: sensors, cameras.
 
 ## Protocols: MQTT
 
-to connect MQTT sensors.
+To connect MQTT sensors.
+
 REST API for data management.
 
