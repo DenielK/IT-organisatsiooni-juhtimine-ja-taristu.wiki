@@ -1,5 +1,7 @@
 Projekti ülevaade
+
 Projekti eesmärk
+
 (Kirjelda projekti eesmärki – mida see lahendab ja kuidas.)
 
 Probleemi kirjeldus
