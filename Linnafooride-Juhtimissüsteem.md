@@ -51,4 +51,5 @@
 
 # **Riskianalüüs**
 
-![image](https://github.com/user-attachments/assets/2182997a-dbe4-41c3-b57d-fdd40438b049)
+
+![Pilt1](https://github.com/user-attachments/assets/059e2c4a-bf9b-4c59-998f-8ac3b59c6fca)
