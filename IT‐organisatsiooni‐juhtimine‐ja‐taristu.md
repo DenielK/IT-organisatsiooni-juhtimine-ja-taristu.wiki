@@ -13,6 +13,7 @@ Lahenduse kirjeldus
 # Arhitektuur
 ## Frontend
 Kasutatud tehnoloogiad: React / Vue.js
+
 Peamised komponendid:
 Kasutajaliides liiklusandmete kuvamiseks
 Signaalide käsitsi muutmise funktsionaalsus
