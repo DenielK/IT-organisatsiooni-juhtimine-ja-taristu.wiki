@@ -17,7 +17,7 @@
 * Advanced algorithmic control that optimises traffic light timing.
 * A real-time management interface that allows manual adjustment and overview of traffic flow.
 
-# # Architecture
+# Architecture
 ## Frontend
 Technologies used.
 
