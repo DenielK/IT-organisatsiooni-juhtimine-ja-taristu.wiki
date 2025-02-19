@@ -22,7 +22,7 @@ Signaalide käsitsi muutmise funktsionaalsus
 
 Kaardiintegratsioon reaalajas andmetega
 
-Backend
+## Backend
 
 Kasutatud tehnoloogiad: Flask / Node.js
 
@@ -34,7 +34,7 @@ Optimeerimisalgoritmid
 
 Autentimine ja andmeturve
 
-Andmebaas
+## Andmebaas
 
 Andmebaas: PostgreSQL
 
@@ -48,7 +48,7 @@ Riistvaraline integratsioon
 
 Kasutatud seadmed: Andurid, kaamerad
 
-Protokollid: MQTT
+## Protokollid: MQTT
 
 Andmete töötlemine reaalajas
 
