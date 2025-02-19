@@ -8,8 +8,8 @@ Probleemi kirjeldus
 Lahenduse kirjeldus
 (Selgita, kuidas tarkvara töötab ja milliseid eeliseid see pakub.)
 
-Arhitektuur
-Frontend
+# Arhitektuur# 
+## Frontend## 
 Kasutatud tehnoloogiad: React / Vue.js
 Peamised komponendid:
 Kasutajaliides liiklusandmete kuvamiseks
