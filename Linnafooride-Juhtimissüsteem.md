@@ -49,3 +49,6 @@
 
 * REST API for data management.
 
+# **Riskianalüüs**
+
+![image](https://github.com/user-attachments/assets/2182997a-dbe4-41c3-b57d-fdd40438b049)
