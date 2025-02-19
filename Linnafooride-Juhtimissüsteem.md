@@ -1,5 +1,7 @@
 # **Project overview**
 
+**Link to my Trello page - [Click Here](https://trello.com/invite/b/67b5d5e124447fea1b69395d/ATTI8fbbc85e2c06bac9992b4fefc8aed39cB8E4692F/traffic-light-management)**
+
 ## **Project objective**
 
 * Optimising urban traffic management to reduce congestion and improve traffic flow.
@@ -19,45 +21,31 @@
 
 # Architecture
 ## Frontend
-Technologies used.
-
-Main components:
-
-User interface for displaying traffic data
-
-Reality visualization for traffic traffic signals
-
-Map integration with real-time data
+* Technology: React/Vue.js
+* Features:
+* * User interface for displaying traffic light status.
+* * Real-time traffic data display.
+* * Manual traffic light management.
 
 ## Backend
 
-Technologies used: Flask / Node.js.
-
-API features:
-
-Traffic data processing
-
-Optimization algorithms
-
-Authentication and data security
+* Technology: Flask (Python) / Node.js
+* Features:
+* * Creation of APIs to collect and process traffic data.
+* * WebSocket connection for real-time data delivery.
+* * Authentication and authorization (JWT/Session).
 
 ## Database
 
-Database: PostgreSQL
-
-Structure and tables:
-
-Traffic data storage
-
-Historical data analysis
-
-Data integration
-
-Devices used: sensors, cameras.
+* Technology: PostgreSQL
+* Features:
+* * Traffic data storage and analysis.
+* * PostgreSQL traffic analytics and traffic data analysis.
+* * Data archiving for historical analysis.
 
 ## Protocols: MQTT
 
-To connect MQTT sensors.
+* To connect MQTT sensors.
 
-REST API for data management.
+* REST API for data management.
 
