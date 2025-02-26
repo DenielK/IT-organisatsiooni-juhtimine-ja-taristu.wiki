@@ -31,7 +31,7 @@ After data collection:
 * Follow the instructions in the console, entering the required data.
 * After executing the program, you will get two files: privacy_template.json and privacy_template.html in the current directory.
 
-****or
+**or**
 
 * Open .py file
 * and launch test by F5
