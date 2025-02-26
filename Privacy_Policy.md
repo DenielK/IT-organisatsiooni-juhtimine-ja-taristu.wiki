@@ -20,3 +20,18 @@ After data collection:
 * Two files are generated:
 * privacy_template.json (the entered data is saved).
 * privacy_template.html (privacy policy web page is generated).
+
+**How to run the code:**
+* Make sure you have Python installed.
+* Copy the code into a file with a .py extension, such as generate_privacy_policy.py.
+* Open a terminal or command prompt.
+* Navigate to the directory where your .py file is located.
+* Run the file using the command:
+* * python generate_privacy_policy.py
+* Follow the instructions in the console, entering the required data.
+* After executing the program, you will get two files: privacy_template.json and privacy_template.html in the current directory.
+
+# or
+
+* Open .py file
+* and launch test by F5
