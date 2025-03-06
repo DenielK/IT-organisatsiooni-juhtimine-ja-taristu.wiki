@@ -1,4 +1,4 @@
-# Veebirakenduste loomise alused
+# [Veebirakenduste loomise alused](https://github.com/DenielK/WebStorm)
 
 * Web development is the process of creating, designing and maintaining websites and web applications. It is based on knowledge of HTML, CSS and JavaScript. HTML is used to create the structure of pages, CSS is used to design them, and JavaScript is used to add interactivity and dynamic elements. These technologies are the foundation of frontend development, that is, working with what the user sees on a website.
 
