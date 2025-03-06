@@ -8,3 +8,4 @@
 
 ## We are currently learning and developing in the following programmes
 * [WebStorm](https://github.com/DenielK/IT-organisatsiooni-juhtimine-ja-taristu/wiki/WebStorm)
+* [WordPress](https://denielkruusman24.thkit.ee/index.html)
