@@ -7,4 +7,4 @@
 * Modern web developers also work with frameworks and libraries that speed up the development process and make it more user-friendly. Popular frameworks for the frontend include React, Angular, and Vue.js, while Django, Flask, and Express are popular for the backend. Developers learn how to optimise sites for mobile devices, security, as well as the principles of working with APIs and integrating third-party services to create complete and scalable web applications.
 
 ## We are currently learning and developing in the following programmes
-* [https://github.com/DenielK/IT-organisatsiooni-juhtimine-ja-taristu/wiki/WebStorm](https://github.com/DenielK/IT-organisatsiooni-juhtimine-ja-taristu/wiki/WebStorm)
+* [WebStorm](https://github.com/DenielK/IT-organisatsiooni-juhtimine-ja-taristu/wiki/WebStorm)
